@@ -1,0 +1,19 @@
+package com.pluralsight;
+
+import java.util.Scanner;
+
+public class Calculator1 {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter principal ($): ");
+        double Principal = scanner.NextDouble ();
+        
+        System.out.print("Enter annual interest rate: ");
+        double rate = scanner.nextDouble() / 100 / 12;
+        
+        
+        }
+
+    }
+}
